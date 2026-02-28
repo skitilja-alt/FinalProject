@@ -1,0 +1,38 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+body
+{
+    background: #F5F5F5;
+    font-family:"Bookman Old Style", serif;
+}
+.content{
+    width: 1000px;
+    margin: 50px auto;
+}
+.logo
+{
+    font-size: 24px;
+    font-weight:bold;
+    letter-spacing: 2pt;
+    word-spacing: 1.8pt;
+}
+.preview{
+    width: 250px;
+    height: 250px;
+    overflow: hidden;
+    padding: 10px;
+    border-radius:2px;
+    background:white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    float: left;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+.preview a
+{
+    text-decoration: none;
+    color:black;
+}
